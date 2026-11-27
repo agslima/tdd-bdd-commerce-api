@@ -20,12 +20,12 @@ black==26.10.1
 nose==1.3.7
 pinocchio==0.5.1
 factory-boy==3.3.3
-coverage==7.17.3
+coverage==7.17.5
 httpie==3.2.4
 
 # Behavior Driven Development
 behave==1.3.3
-selenium==4.52.0
+selenium==4.54.0
 compare==0.2b0
 requests==2.34.2
 h11>=0.16.0 # not directly required, pinned by Snyk to avoid a vulnerability
