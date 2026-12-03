@@ -3,30 +3,31 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     groups:
       github-actions:
         patterns:
           - "*"
     commit-message:
-      prefix: "ci"
+      prefix: ":robot:ci"
       include: "scope"
 
   - package-ecosystem: "pip"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     groups:
       pip-dependencies:
         patterns:
           - "*"
     commit-message:
-      prefix: "fix"
+      prefix: ":robot:fix"
       include: "scope"
   
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     commit-message:
-      prefix: "ci"
+      prefix: ":robot:fix"
+      include: "scope"
