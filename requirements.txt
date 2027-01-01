@@ -1,34 +1,34 @@
 # Pinned dependencies that cause breakage
 Werkzeug==3.1.9
-SQLAlchemy==2.1.9
+SQLAlchemy==2.1.10
 
 # Runtime dependencies
 Flask==3.1.3
 Flask-SQLAlchemy==3.1.1
 psycopg2-binary==2.9.13
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 
 # Runtime tools
 gunicorn==27.0.1
 honcho==2.0.0
 
 # Code quality
-pylint==4.1.5
-black==26.10.1
+pylint==4.2.1
+black==26.12.0
 
 # Testing dependencies
 nose==1.3.7
 pinocchio==0.5.1
 factory-boy==3.3.3
-coverage==7.18.0
+coverage==7.18.1
 httpie==3.2.4
 
 # Behavior Driven Development
 behave==1.3.3
-selenium==4.54.0
+selenium==4.55.0
 compare==0.2b0
 requests==2.34.2
 h11>=0.16.0 # not directly required, pinned by Snyk to avoid a vulnerability
 setuptools>=84.2.1 # not directly required, pinned by Snyk to avoid a vulnerability
 zipp>=4.1.2 # not directly required, pinned by Snyk to avoid a vulnerability
-urllib3>=2.8.0 # not directly required, pinned by Snyk to avoid a vulnerability
+urllib3>=2.8.1 # not directly required, pinned by Snyk to avoid a vulnerability
